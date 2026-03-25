@@ -1,0 +1,13 @@
+docker compose up -d --build
+
+docker compose exec app bash
+
+git clone https://github.com/username/nama-repo.git .
+
+chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache
+chmod -R 775 /var/www/storage /var/www/bootstrap/cache
+
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
