@@ -13,6 +13,20 @@ chmod -R 775 /var/www/storage /var/www/bootstrap/cache
 composer install
 cp .env.example .env
 php artisan key:generate
-php artisan migrate
+php artisan migrate --seed
 
 #server
+1. tampilkan code ssh
+cat ~/.ssh/id_ed25519.pub
+Akan muncul teks panjang yang diawali dengan ssh-ed25519.... Blok teks tersebut menggunakan mouse di PuTTY (otomatis ter-copy).
+
+2. Daftarkan di Akun GitHub Anda
+a Buka browser di PC Anda, masuk ke GitHub.
+b Klik foto profil (pojok kanan atas) > Settings.
+c Di menu sebelah kiri, klik SSH and GPG keys.
+d Klik tombol hijau New SSH Key.
+e Title: Isi bebas (misal: Ubuntu-Server-Tokolabs).
+f Key: Paste kode yang Anda copy dari PuTTY tadi.
+g Klik Add SSH Key.
+
+3. 
