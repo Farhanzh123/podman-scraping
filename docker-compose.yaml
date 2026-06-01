@@ -8,6 +8,7 @@ services:
     working_dir: /var/www
     volumes:
       - ./app:/var/www
+      - shared_captcha:/var/www/public/storage/captchas
     networks:
       - laravel
     depends_on:
@@ -76,6 +77,22 @@ services:
     depends_on:
       - mysql
 
+  python_scraper:
+    build:
+      context: ./docker/python
+      dockerfile: Dockerfile
+    container_name: python_scraper_worker
+    restart: unless-stopped
+    working_dir: /app
+    volumes:
+      - ./python-scraping:/app
+      # Shared Volume: Python menaruh screenshot captcha di sini
+      - shared_captcha:/app/shared_storage
+    networks:
+      - laravel
+    depends_on:
+      app:
+        condition: service_healthy
 networks:
   laravel:
     driver: bridge
@@ -83,3 +100,4 @@ networks:
 volumes:
   mysql_data:
   redis_data:
+  shared_captcha:
