@@ -1,0 +1,39 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install system dependencies yang dibutuhkan Google Chrome & Selenium
+RUN apt-get update && apt-get install -y \
+    wget \
+    gnupg \
+    curl \
+    unzip \
+    libglib2.0-0 \
+    libnss3 \
+    libgconf-2-4 \
+    libfontconfig1 \
+    libxrender1 \
+    libxtst6 \
+    libxi6 \
+    libatk-bridge2.0-0 \
+    libgtk-3-0 \
+    libxss1 \
+    libasound2 \
+    && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+# Install Google Chrome Stabil secara resmi ke dalam sistem Linux Container
+RUN curl -sS -o - https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add - \
+    && echo "deb [arch=amd64] http://dl.google.com/browser/chrome/debian/ stable main" >> /etc/apt/sources.list.d/google-chrome.list \
+    && apt-get update && apt-get install -y google-chrome-stable \
+    && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+# Install Python Libraries untuk Automation dan Machine Learning Clustering
+RUN pip install --no-cache-dir \
+    undetected-chromedriver \
+    selenium \
+    requests \
+    scikit-learn \
+    numpy
+
+# Jalankan script utama worker secara default saat container dinyalakan
+CMD ["python", "scraping_clustering.py"]
