@@ -32,3 +32,22 @@ f Key: Paste kode yang Anda copy dari PuTTY tadi.
 g Klik Add SSH Key.
 
 3. 
+
+1. Siapkan direktori lokal:Bash
+mkdir app
+2. Nyalakan Docker:Bash
+docker compose up -d --build
+3. Masuk ke kontainer aplikasi:Bash
+docker compose exec app bash
+4. Unduh repositori Laravel Anda ke dalam folder /var/www:Bash
+git clone https://github.com/username/nama-repo.git .
+5. Amankan hak akses file (Krusial):Bash
+chown -R www-data:www-data /var/www
+chmod -R 775 /var/www/storage /var/www/bootstrap/cache
+6. Instalasi dependensi & inisialisasi Laravel:Bash
+composer install
+cp .env.example .env
+php artisan key:generate
+7. Sesuaikan konfigurasi .env di dalam proyek Laravel Anda agar DB_HOST=mysql dan REDIS_HOST=redis sesuai dengan file .env Docker yang Anda unggah tadi.  
+8. Jalankan migrasi database:Bash
+php artisan migrate --seed
