@@ -34,5 +34,8 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 # Copy custom php.ini
 COPY php.ini /usr/local/etc/php/conf.d/custom.ini
 
+# Mengatur kepemilikan direktori kerja ke user www-data secara default
+RUN chown -R www-data:www-data /var/www
+
 EXPOSE 9000
 CMD ["php-fpm"]
