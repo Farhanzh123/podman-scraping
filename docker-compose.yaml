@@ -77,17 +77,16 @@ services:
     depends_on:
       - mysql
 
-  python_scraper:
+  python:
     build:
       context: ./docker/python
       dockerfile: Dockerfile
-    container_name: python_scraper_worker
+    container_name: python
     restart: unless-stopped
     working_dir: /app
     volumes:
-      - ./python-scraping:/app
-      # Shared Volume: Python menaruh screenshot captcha di sini
-      - shared_captcha:/app/shared_storage
+      - ./docker/python:/app
+
     networks:
       - laravel
     depends_on:
