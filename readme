@@ -7,8 +7,8 @@ docker compose exec app bash
 
 git clone https://github.com/username/nama-repo.git .
 
-chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache
-chmod -R 775 /var/www/storage /var/www/bootstrap/cache
+chown -R www-data:www-data /var/www/scraping-web /var/www/scraping-web/bootstrap/cache/
+chmod -R 775 /var/www/scraping-web /var/www/scraping-web/bootstrap/cache/
 
 masuk container terlebih dahulu
 
@@ -16,6 +16,7 @@ composer install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate --seed
+podman compose exec app bash -c "cd /var/www/scraping-web && php artisan config:clear && php artisan migrate --seed"
 
 #server
 1. tampilkan code ssh

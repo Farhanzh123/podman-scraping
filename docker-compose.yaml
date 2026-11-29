@@ -8,7 +8,6 @@ services:
     working_dir: /var/www
     volumes:
       - ./app:/var/www
-      - shared_captcha:/var/www/public/storage/captchas
     networks:
       - laravel
     depends_on:
