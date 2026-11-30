@@ -1,0 +1,140 @@
+2026/09/26-01:20:45.940 5 Reusing MANIFEST /home/farhanzaizhanafi/laravelxpython/python/shopee_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/09/26-01:20:45.948 5 Recovering log #3371
+2026/09/26-01:20:45.949 5 Level-0 table #3374: started
+2026/09/26-01:20:45.952 5 Level-0 table #3374: 21636 bytes OK
+2026/09/26-01:20:45.957 5 Delete type=0 #3371
+2026/09/26-01:20:45.960 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:20:45.973 7 Generated table #3376@0: 1035 keys, 149157 bytes
+2026/09/26-01:20:45.973 7 Compacted 4@0 + 1@1 files => 149157 bytes
+2026/09/26-01:20:45.975 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:20:45.977 7 Delete type=2 #3366
+2026/09/26-01:20:45.977 7 Delete type=2 #3368
+2026/09/26-01:20:45.977 7 Delete type=2 #3370
+2026/09/26-01:20:45.977 7 Delete type=2 #3372
+2026/09/26-01:20:45.977 7 Delete type=2 #3374
+2026/09/26-01:21:45.968 7 Level-0 table #3378: started
+2026/09/26-01:21:45.971 7 Level-0 table #3378: 97202 bytes OK
+2026/09/26-01:21:45.974 7 Delete type=0 #3375
+2026/09/26-01:22:53.773 7 Level-0 table #3380: started
+2026/09/26-01:22:53.776 7 Level-0 table #3380: 87979 bytes OK
+2026/09/26-01:22:53.779 7 Delete type=0 #3377
+2026/09/26-01:23:53.773 5 Level-0 table #3382: started
+2026/09/26-01:23:53.776 5 Level-0 table #3382: 20749 bytes OK
+2026/09/26-01:23:53.778 5 Delete type=0 #3379
+2026/09/26-01:24:53.773 7 Level-0 table #3384: started
+2026/09/26-01:24:53.775 7 Level-0 table #3384: 20749 bytes OK
+2026/09/26-01:24:53.777 7 Delete type=0 #3381
+2026/09/26-01:24:53.777 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:24:53.782 7 Generated table #3385@0: 1048 keys, 203318 bytes
+2026/09/26-01:24:53.782 7 Compacted 4@0 + 1@1 files => 203318 bytes
+2026/09/26-01:24:53.784 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:24:53.784 7 Delete type=2 #3376
+2026/09/26-01:24:53.784 7 Delete type=2 #3378
+2026/09/26-01:24:53.784 7 Delete type=2 #3380
+2026/09/26-01:24:53.784 7 Delete type=2 #3382
+2026/09/26-01:24:53.784 7 Delete type=2 #3384
+2026/09/26-01:25:53.773 7 Level-0 table #3387: started
+2026/09/26-01:25:53.776 7 Level-0 table #3387: 20749 bytes OK
+2026/09/26-01:25:53.778 7 Delete type=0 #3383
+2026/09/26-01:26:53.774 7 Level-0 table #3389: started
+2026/09/26-01:26:53.779 7 Level-0 table #3389: 20749 bytes OK
+2026/09/26-01:26:53.782 7 Delete type=0 #3386
+2026/09/26-01:27:53.773 7 Level-0 table #3391: started
+2026/09/26-01:27:53.775 7 Level-0 table #3391: 20749 bytes OK
+2026/09/26-01:27:53.777 7 Delete type=0 #3388
+2026/09/26-01:28:53.773 7 Level-0 table #3393: started
+2026/09/26-01:28:53.775 7 Level-0 table #3393: 20749 bytes OK
+2026/09/26-01:28:53.777 7 Delete type=0 #3390
+2026/09/26-01:28:53.777 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:28:53.783 7 Generated table #3394@0: 1048 keys, 203319 bytes
+2026/09/26-01:28:53.784 7 Compacted 4@0 + 1@1 files => 203319 bytes
+2026/09/26-01:28:53.785 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:28:53.786 7 Delete type=2 #3385
+2026/09/26-01:28:53.786 7 Delete type=2 #3387
+2026/09/26-01:28:53.786 7 Delete type=2 #3389
+2026/09/26-01:28:53.786 7 Delete type=2 #3391
+2026/09/26-01:28:53.786 7 Delete type=2 #3393
+2026/09/26-01:29:53.773 7 Level-0 table #3396: started
+2026/09/26-01:29:53.776 7 Level-0 table #3396: 20749 bytes OK
+2026/09/26-01:29:53.781 7 Delete type=0 #3392
+2026/09/26-01:30:53.773 7 Level-0 table #3398: started
+2026/09/26-01:30:53.775 7 Level-0 table #3398: 20749 bytes OK
+2026/09/26-01:30:53.778 7 Delete type=0 #3395
+2026/09/26-01:31:53.773 7 Level-0 table #3400: started
+2026/09/26-01:31:53.775 7 Level-0 table #3400: 20749 bytes OK
+2026/09/26-01:31:53.778 7 Delete type=0 #3397
+2026/09/26-01:32:53.773 7 Level-0 table #3402: started
+2026/09/26-01:32:53.775 7 Level-0 table #3402: 20749 bytes OK
+2026/09/26-01:32:53.778 7 Delete type=0 #3399
+2026/09/26-01:32:53.778 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:32:53.784 7 Generated table #3403@0: 1048 keys, 203319 bytes
+2026/09/26-01:32:53.784 7 Compacted 4@0 + 1@1 files => 203319 bytes
+2026/09/26-01:32:53.785 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:32:53.786 7 Delete type=2 #3394
+2026/09/26-01:32:53.786 7 Delete type=2 #3396
+2026/09/26-01:32:53.786 7 Delete type=2 #3398
+2026/09/26-01:32:53.786 7 Delete type=2 #3400
+2026/09/26-01:32:53.786 7 Delete type=2 #3402
+2026/09/26-01:33:53.773 7 Level-0 table #3405: started
+2026/09/26-01:33:53.776 7 Level-0 table #3405: 20749 bytes OK
+2026/09/26-01:33:53.778 7 Delete type=0 #3401
+2026/09/26-01:34:53.773 7 Level-0 table #3407: started
+2026/09/26-01:34:53.775 7 Level-0 table #3407: 20749 bytes OK
+2026/09/26-01:34:53.778 7 Delete type=0 #3404
+2026/09/26-01:35:53.773 7 Level-0 table #3409: started
+2026/09/26-01:35:53.775 7 Level-0 table #3409: 20749 bytes OK
+2026/09/26-01:35:53.777 7 Delete type=0 #3406
+2026/09/26-01:36:53.773 7 Level-0 table #3411: started
+2026/09/26-01:36:53.775 7 Level-0 table #3411: 20749 bytes OK
+2026/09/26-01:36:53.777 7 Delete type=0 #3408
+2026/09/26-01:36:53.778 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:36:53.782 7 Generated table #3412@0: 1048 keys, 203320 bytes
+2026/09/26-01:36:53.782 7 Compacted 4@0 + 1@1 files => 203320 bytes
+2026/09/26-01:36:53.784 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:36:53.784 7 Delete type=2 #3403
+2026/09/26-01:36:53.784 7 Delete type=2 #3405
+2026/09/26-01:36:53.784 7 Delete type=2 #3407
+2026/09/26-01:36:53.784 7 Delete type=2 #3409
+2026/09/26-01:36:53.784 7 Delete type=2 #3411
+2026/09/26-01:37:53.773 7 Level-0 table #3414: started
+2026/09/26-01:37:53.775 7 Level-0 table #3414: 20749 bytes OK
+2026/09/26-01:37:53.778 7 Delete type=0 #3410
+2026/09/26-01:38:53.773 7 Level-0 table #3416: started
+2026/09/26-01:38:53.775 7 Level-0 table #3416: 20749 bytes OK
+2026/09/26-01:38:53.778 7 Delete type=0 #3413
+2026/09/26-01:39:53.773 7 Level-0 table #3418: started
+2026/09/26-01:39:53.775 7 Level-0 table #3418: 20749 bytes OK
+2026/09/26-01:39:53.778 7 Delete type=0 #3415
+2026/09/26-01:40:53.773 7 Level-0 table #3420: started
+2026/09/26-01:40:53.776 7 Level-0 table #3420: 20749 bytes OK
+2026/09/26-01:40:53.780 7 Delete type=0 #3417
+2026/09/26-01:40:53.780 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:40:53.784 7 Generated table #3421@0: 1048 keys, 203320 bytes
+2026/09/26-01:40:53.784 7 Compacted 4@0 + 1@1 files => 203320 bytes
+2026/09/26-01:40:53.786 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:40:53.787 7 Delete type=2 #3412
+2026/09/26-01:40:53.787 7 Delete type=2 #3414
+2026/09/26-01:40:53.787 7 Delete type=2 #3416
+2026/09/26-01:40:53.787 7 Delete type=2 #3418
+2026/09/26-01:40:53.787 7 Delete type=2 #3420
+2026/09/26-01:41:53.773 7 Level-0 table #3423: started
+2026/09/26-01:41:53.776 7 Level-0 table #3423: 20749 bytes OK
+2026/09/26-01:41:53.781 7 Delete type=0 #3419
+2026/09/26-01:42:53.773 7 Level-0 table #3425: started
+2026/09/26-01:42:53.775 7 Level-0 table #3425: 20749 bytes OK
+2026/09/26-01:42:53.777 7 Delete type=0 #3422
+2026/09/26-01:43:53.773 7 Level-0 table #3427: started
+2026/09/26-01:43:53.775 7 Level-0 table #3427: 20749 bytes OK
+2026/09/26-01:43:53.778 7 Delete type=0 #3424
+2026/09/26-01:44:53.773 7 Level-0 table #3429: started
+2026/09/26-01:44:53.781 7 Level-0 table #3429: 20749 bytes OK
+2026/09/26-01:44:53.785 7 Delete type=0 #3426
+2026/09/26-01:44:53.785 7 Compacting 4@0 + 1@1 files
+2026/09/26-01:44:53.791 7 Generated table #3430@0: 1048 keys, 203320 bytes
+2026/09/26-01:44:53.791 7 Compacted 4@0 + 1@1 files => 203320 bytes
+2026/09/26-01:44:53.793 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/26-01:44:53.793 7 Delete type=2 #3421
+2026/09/26-01:44:53.793 7 Delete type=2 #3423
+2026/09/26-01:44:53.793 7 Delete type=2 #3425
+2026/09/26-01:44:53.793 7 Delete type=2 #3427
+2026/09/26-01:44:53.793 7 Delete type=2 #3429

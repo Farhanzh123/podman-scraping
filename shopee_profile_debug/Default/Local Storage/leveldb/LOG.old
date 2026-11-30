@@ -1,0 +1,47 @@
+2026/12/01-02:22:47.264 5 Reusing MANIFEST /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/01-02:22:47.265 5 Recovering log #111
+2026/12/01-02:22:47.265 5 Reusing old log /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Local Storage/leveldb/000111.log 
+2026/12/01-02:23:47.271 5 Level-0 table #115: started
+2026/12/01-02:23:47.272 5 Level-0 table #115: 27550 bytes OK
+2026/12/01-02:23:47.275 5 Delete type=0 #111
+2026/12/01-02:28:41.127 9 Level-0 table #117: started
+2026/12/01-02:28:41.129 9 Level-0 table #117: 15653 bytes OK
+2026/12/01-02:28:41.132 9 Delete type=0 #114
+2026/12/01-02:31:41.126 9 Level-0 table #119: started
+2026/12/01-02:31:41.128 9 Level-0 table #119: 15359 bytes OK
+2026/12/01-02:31:41.131 9 Delete type=0 #116
+2026/12/01-02:31:41.131 9 Compacting 4@0 + 1@1 files
+2026/12/01-02:31:41.134 9 Generated table #120@0: 82 keys, 65721 bytes
+2026/12/01-02:31:41.134 9 Compacted 4@0 + 1@1 files => 65721 bytes
+2026/12/01-02:31:41.136 9 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/01-02:31:41.136 9 Delete type=2 #109
+2026/12/01-02:31:41.136 9 Delete type=2 #112
+2026/12/01-02:31:41.136 9 Delete type=2 #115
+2026/12/01-02:31:41.136 9 Delete type=2 #117
+2026/12/01-02:31:41.137 9 Delete type=2 #119
+2026/12/01-02:34:41.126 9 Level-0 table #122: started
+2026/12/01-02:34:41.128 9 Level-0 table #122: 15359 bytes OK
+2026/12/01-02:34:41.130 9 Delete type=0 #118
+2026/12/01-02:37:41.126 9 Level-0 table #124: started
+2026/12/01-02:37:41.128 9 Level-0 table #124: 15359 bytes OK
+2026/12/01-02:37:41.130 9 Delete type=0 #121
+2026/12/01-02:40:41.126 9 Level-0 table #126: started
+2026/12/01-02:40:41.133 9 Level-0 table #126: 15359 bytes OK
+2026/12/01-02:40:41.137 9 Delete type=0 #123
+2026/12/01-02:43:41.126 9 Level-0 table #128: started
+2026/12/01-02:43:41.129 9 Level-0 table #128: 15359 bytes OK
+2026/12/01-02:43:41.132 9 Delete type=0 #125
+2026/12/01-02:43:41.132 9 Compacting 4@0 + 1@1 files
+2026/12/01-02:43:41.134 9 Generated table #129@0: 82 keys, 65720 bytes
+2026/12/01-02:43:41.134 9 Compacted 4@0 + 1@1 files => 65720 bytes
+2026/12/01-02:43:41.136 9 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/01-02:43:41.136 9 Delete type=2 #120
+2026/12/01-02:43:41.136 9 Delete type=2 #122
+2026/12/01-02:43:41.136 9 Delete type=2 #124
+2026/12/01-02:43:41.136 9 Delete type=2 #126
+2026/12/01-02:43:41.136 9 Delete type=2 #128
+2026/12/01-02:46:41.127 9 Level-0 table #131: started
+2026/12/01-02:46:41.129 9 Level-0 table #131: 15359 bytes OK
+2026/12/01-02:46:41.131 9 Delete type=0 #127
+2026/12/01-02:49:08.573 5 Level-0 table #133: started
+2026/12/01-02:49:08.576 5 Level-0 table #133: 15359 bytes OK

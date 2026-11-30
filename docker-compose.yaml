@@ -5,9 +5,9 @@ services:
       dockerfile: Dockerfile
     container_name: laravel_app
     restart: unless-stopped
-    working_dir: /var/www
+    working_dir: /var/www/scraping-web
     volumes:
-      - ./app:/var/www
+      - ./app:/var/www:z
     networks:
       - laravel
     depends_on:
@@ -24,15 +24,15 @@ services:
     container_name: laravel_nginx
     restart: unless-stopped
     ports:
-      - "80:80"
+      - "8080:80"
     volumes:
-      - ./app:/var/www
-      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+      - ./app:/var/www:z
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:z
     networks:
       - laravel
     depends_on:
       app:
-        condition: service_healthy    # ← tunggu app sehat dulu
+        condition: service_healthy
 
   mysql:
     image: mysql:8.0
@@ -44,10 +44,10 @@ services:
       MYSQL_USER: ${DB_USERNAME}
       MYSQL_PASSWORD: ${DB_PASSWORD}
     ports:
-      - "3306:3306"
+      - "3307:3306"
     volumes:
       - mysql_data:/var/lib/mysql
-      - ./docker/mysql/my.cnf:/etc/mysql/conf.d/my.cnf
+      - ./docker/mysql/my.cnf:/etc/mysql/conf.d/my.cnf:z
     networks:
       - laravel
 
@@ -83,14 +83,20 @@ services:
     container_name: python
     restart: unless-stopped
     working_dir: /app
+    environment:
+      - DISPLAY=${DISPLAY}
+      - XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-/tmp}
+    ports:
+      - "9222:9222"
+      - "2222:22"
     volumes:
-      - ./docker/python:/app
-
+      - ./docker/python:/app:z
     networks:
       - laravel
     depends_on:
       app:
         condition: service_healthy
+    command: ["/usr/sbin/sshd", "-D", "-e"]
 networks:
   laravel:
     driver: bridge
