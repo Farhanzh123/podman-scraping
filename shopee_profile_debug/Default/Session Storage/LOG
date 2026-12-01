@@ -1,3 +1,2 @@
-2026/12/01-02:50:59.184 5 Reusing MANIFEST /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Session Storage/MANIFEST-000001
-2026/12/01-02:50:59.185 5 Recovering log #3
-2026/12/01-02:50:59.185 5 Reusing old log /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Session Storage/000003.log 
+2026/12/01-19:16:35.928 5 Creating DB /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Session Storage since it was missing.
+2026/12/01-19:16:35.933 5 Reusing MANIFEST /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/Session Storage/MANIFEST-000001

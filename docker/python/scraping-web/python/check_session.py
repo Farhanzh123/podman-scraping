@@ -44,7 +44,7 @@ def check_shopee_session():
     try:
         # 1. Cek Sesi Main Shopee
         driver.get("https://shopee.co.id")
-        time.sleep(2)
+        time.sleep(3)
 
         cookies = {c["name"]: c["value"] for c in driver.get_cookies()}
         if "SPC_EC" in cookies or "SPC_U" in cookies:
@@ -52,7 +52,7 @@ def check_shopee_session():
 
         # 2. Cek Sesi Dashboard Afiliasi
         driver.get("https://affiliate.shopee.co.id/offer/custom_link")
-        time.sleep(2)
+        time.sleep(3)
 
         current_url = driver.current_url
         if "login" not in current_url and "custom_link" in current_url:

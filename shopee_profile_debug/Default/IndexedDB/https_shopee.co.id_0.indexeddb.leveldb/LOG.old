@@ -1,3 +1,12 @@
-2026/12/01-02:23:44.637 1ce1 Reusing MANIFEST /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/IndexedDB/https_shopee.co.id_0.indexeddb.leveldb/MANIFEST-000001
-2026/12/01-02:23:44.637 1ce1 Recovering log #4
-2026/12/01-02:23:44.641 1ce1 Reusing old log /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/IndexedDB/https_shopee.co.id_0.indexeddb.leveldb/000004.log 
+2026/12/01-19:16:45.574 2ccf Reusing MANIFEST /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/IndexedDB/https_shopee.co.id_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/01-19:16:45.574 2ccf Recovering log #4
+2026/12/01-19:16:45.606 2ccf Reusing old log /home/farhanzaizhanafi/podman-project/shopee_profile_debug/Default/IndexedDB/https_shopee.co.id_0.indexeddb.leveldb/000004.log 
+2026/12/01-19:16:49.169 2cd3 Level-0 table #8: started
+2026/12/01-19:16:49.181 2cd3 Level-0 table #8: 2287675 bytes OK
+2026/12/01-19:16:49.184 2cd3 Delete type=0 #4
+2026/12/01-19:16:56.419 2cd0 Compacting 1@1 + 1@2 files
+2026/12/01-19:16:56.429 2cd0 Generated table #9@1: 749 keys, 87648 bytes
+2026/12/01-19:16:56.429 2cd0 Compacted 1@1 + 1@2 files => 87648 bytes
+2026/12/01-19:16:56.431 2cd0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-19:16:56.431 2cd0 Delete type=2 #5
+2026/12/01-19:16:56.431 2cd0 Delete type=2 #8
