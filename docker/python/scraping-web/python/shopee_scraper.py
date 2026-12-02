@@ -9,7 +9,7 @@ from selenium.webdriver.chrome.service import Service
 
 # Default Affiliate ID
 DEFAULT_AFFILIATE_ID = "11316621772"
-CHROMEDRIVER_PATH = "/app/scraping-web/python/bin/chromedriver-155"
+CHROMEDRIVER_PATH = "/app/scraping-web/python/bin/chromedriver-157"
 
 
 def generate_shopee_product_url(shop_id, item_id):

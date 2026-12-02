@@ -5,7 +5,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
 
-CHROMEDRIVER_PATH = "/app/scraping-web/python/bin/chromedriver-155"
+CHROMEDRIVER_PATH = "/app/scraping-web/python/bin/chromedriver-157"
 
 
 def check_shopee_session():

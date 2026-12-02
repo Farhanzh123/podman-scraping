@@ -3,9 +3,8 @@ import subprocess
 
 
 def launch_chrome_for_login():
-    ssh_user = os.getenv("FEDORA_SSH_USER", "farhanzaizhanafi")
-    ssh_host = os.getenv("FEDORA_SSH_HOST", "host.containers.internal")
-    ssh_key = os.getenv("FEDORA_SSH_KEY", "/root/.ssh/id_ed25519")
+    ssh_config = os.getenv("FEDORA_SSH_CONFIG", "/root/.ssh/config")
+    ssh_alias = os.getenv("FEDORA_SSH_ALIAS", "chrome-host")
 
     remote_script = """
 WAYLAND_SOCKET=$(ls /run/user/$(id -u)/wayland-* 2>/dev/null | grep -v '\\.lock$' | head -n 1 | xargs basename)
@@ -23,13 +22,11 @@ google-chrome \\
 
     cmd = [
         "ssh",
-        "-i",
-        ssh_key,
-        "-o",
-        "StrictHostKeyChecking=accept-new",
+        "-F",
+        ssh_config,
         "-o",
         "BatchMode=yes",
-        f"{ssh_user}@{ssh_host}",
+        ssh_alias,
         remote_script,
     ]
 
